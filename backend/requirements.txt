@@ -275,7 +275,7 @@ pyjwt==2.15.1
     #   langgraph-api
     #   twilio
     #   vehicle-sales-agent
-python-dateutil==3.0.0
+python-dateutil==4.0.0
     # via
     #   croniter
     #   pandas
