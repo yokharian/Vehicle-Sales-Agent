@@ -30,7 +30,7 @@
     "aws-amplify": "^6.22.3",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "katex": "^0.19.0",
+    "katex": "^0.19.2",
     "lucide-react": "^1.94.0",
     "nuqs": "^2.10.2",
     "posthog-js": "^1.467.2",
