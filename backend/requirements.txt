@@ -214,7 +214,7 @@ opentelemetry-sdk==1.46.2
     #   langsmith
     #   opentelemetry-exporter-otlp-proto-http
     #   opentelemetry-exporter-prometheus
-opentelemetry-semantic-conventions==0.67b1
+opentelemetry-semantic-conventions==0.67b2
     # via opentelemetry-sdk
 orjson==3.13.0
     # via
